@@ -1,0 +1,28 @@
+# Rust / Cargo
+/target/
+
+# Cargo.lock
+# Library projects usually don't commit Cargo.lock.
+# Binary/application projects should usually commit it.
+# /Cargo.lock
+
+# RustRover / IntelliJ IDEA
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Backup / temporary files
+*.swp
+*.swo
+*~
